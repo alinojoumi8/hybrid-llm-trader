@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>StockBench Strategy Evaluation Report</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background: #f5f5f5; }
+        .container { max-width: 1200px; margin: 0 auto; background: white; padding: 20px; border-radius: 8px; }
+        h1 { color: #333; border-bottom: 2px solid #4CAF50; padding-bottom: 10px; }
+        h2 { color: #555; margin-top: 30px; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        th, td { padding: 12px; text-align: left; border-bottom: 1px solid #ddd; }
+        th { background: #4CAF50; color: white; }
+        tr:hover { background: #f5f5f5; }
+        .metric { display: inline-block; margin: 10px 20px 10px 0; padding: 15px; background: #f9f9f9; border-radius: 5px; }
+        .metric-label { font-size: 12px; color: #666; }
+        .metric-value { font-size: 24px; font-weight: bold; color: #333; }
+        .positive { color: #4CAF50; }
+        .negative { color: #f44336; }
+        .chart { height: 300px; margin: 20px 0; background: #f9f9f9; border-radius: 5px; padding: 20px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎯 StockBench Strategy Evaluation Report</h1>
+        <p>Generated: 2026-02-12 17:25:32</p>
+        
+        <h2>📊 Strategy Comparison</h2>
+        <table>
+            <tr>
+                <th>Strategy</th>
+                <th>Symbol</th>
+                <th>Total Return</th>
+                <th>Sharpe Ratio</th>
+                <th>Max Drawdown</th>
+                <th>Win Rate</th>
+                <th>Total Trades</th>
+                <th>Profit Factor</th>
+            </tr>
+
+            <tr>
+                <td><strong>smart_money</strong></td>
+                <td>BTCUSD</td>
+                <td class="negative">-1.36%</td>
+                <td>-1.73</td>
+                <td class="negative">-3.46%</td>
+                <td>50.2%</td>
+                <td>249</td>
+                <td>0.92</td>
+            </tr>
+
+            <tr>
+                <td><strong>macro_event</strong></td>
+                <td>BTCUSD</td>
+                <td class="negative">-0.10%</td>
+                <td>-0.35</td>
+                <td class="negative">-2.36%</td>
+                <td>49.3%</td>
+                <td>227</td>
+                <td>0.99</td>
+            </tr>
+
+            <tr>
+                <td><strong>sentiment</strong></td>
+                <td>BTCUSD</td>
+                <td class="positive">+1.25%</td>
+                <td>1.10</td>
+                <td class="negative">-1.90%</td>
+                <td>49.4%</td>
+                <td>247</td>
+                <td>1.08</td>
+            </tr>
+
+            <tr>
+                <td><strong>random</strong></td>
+                <td>BTCUSD</td>
+                <td class="negative">-1.23%</td>
+                <td>-1.59</td>
+                <td class="negative">-3.75%</td>
+                <td>45.8%</td>
+                <td>227</td>
+                <td>0.92</td>
+            </tr>
+
+        </table>
+        
+        <h2>📈 Detailed Metrics</h2>
+
+        <h3>smart_money - BTCUSD</h3>
+        <div class="metric">
+            <div class="metric-label">Total Return</div>
+            <div class="metric-value negative">-1.36%</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">Sharpe Ratio</div>
+            <div class="metric-value">-1.73</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">Max Drawdown</div>
+            <div class="metric-value negative">-3.46%</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">Win Rate</div>
+            <div class="metric-value">50.2%</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">Total Trades</div>
+            <div class="metric-value">249</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">Avg Win</div>
+            <div class="metric-value positive">$117.66</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">Avg Loss</div>
+            <div class="metric-value negative">-$129.54</div>
+        </div>
+
+        <h3>macro_event - BTCUSD</h3>
+        <div class="metric">
+            <div class="metric-label">Total Return</div>
+            <div class="metric-value negative">-0.10%</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">Sharpe Ratio</div>
+            <div class="metric-value">-0.35</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">Max Drawdown</div>
+            <div class="metric-value negative">-2.36%</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">Win Rate</div>
+            <div class="metric-value">49.3%</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">Total Trades</div>
+            <div class="metric-value">227</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">Avg Win</div>
+            <div class="metric-value positive">$130.30</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">Avg Loss</div>
+            <div class="metric-value negative">-$128.88</div>
+        </div>
+
+        <h3>sentiment - BTCUSD</h3>
+        <div class="metric">
+            <div class="metric-label">Total Return</div>
+            <div class="metric-value positive">+1.25%</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">Sharpe Ratio</div>
+            <div class="metric-value">1.10</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">Max Drawdown</div>
+            <div class="metric-value negative">-1.90%</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">Win Rate</div>
+            <div class="metric-value">49.4%</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">Total Trades</div>
+            <div class="metric-value">247</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">Avg Win</div>
+            <div class="metric-value positive">$141.88</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">Avg Loss</div>
+            <div class="metric-value negative">-$128.47</div>
+        </div>
+
+        <h3>random - BTCUSD</h3>
+        <div class="metric">
+            <div class="metric-label">Total Return</div>
+            <div class="metric-value negative">-1.23%</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">Sharpe Ratio</div>
+            <div class="metric-value">-1.59</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">Max Drawdown</div>
+            <div class="metric-value negative">-3.75%</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">Win Rate</div>
+            <div class="metric-value">45.8%</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">Total Trades</div>
+            <div class="metric-value">227</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">Avg Win</div>
+            <div class="metric-value positive">$138.47</div>
+        </div>
+        <div class="metric">
+            <div class="metric-label">Avg Loss</div>
+            <div class="metric-value negative">-$127.04</div>
+        </div>
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,895 @@
+{
+  "summary": {
+    "total_events_tested": 200,
+    "total_trades": 84,
+    "winning_trades": 45,
+    "losing_trades": 39,
+    "win_rate": 53.57142857142857,
+    "total_return": 7.260241630745345,
+    "avg_return_per_trade": 0.08643144798506362,
+    "avg_win": 0.7990110411491426,
+    "avg_loss": 0.7357757748965659,
+    "profit_factor": 1.2530119204320818,
+    "max_drawdown": 0.5,
+    "avg_holding_period_hours": 28.297619047619047
+  },
+  "by_bank": {
+    "FOMC": {
+      "trades": 7,
+      "total_pnl": -0.7312375041567541,
+      "win_rate": 42.857142857142854
+    },
+    "ECB": {
+      "trades": 7,
+      "total_pnl": -0.43044569534760757,
+      "win_rate": 42.857142857142854
+    },
+    "BoE": {
+      "trades": 14,
+      "total_pnl": -3.40910951718056,
+      "win_rate": 28.57142857142857
+    },
+    "BoJ": {
+      "trades": 15,
+      "total_pnl": -0.11889321561832389,
+      "win_rate": 46.666666666666664
+    },
+    "RBA": {
+      "trades": 13,
+      "total_pnl": 0.8302241146779816,
+      "win_rate": 53.84615384615385
+    },
+    "BoC": {
+      "trades": 12,
+      "total_pnl": 7.775909925457336,
+      "win_rate": 91.66666666666666
+    },
+    "SNB": {
+      "trades": 16,
+      "total_pnl": 3.343793522913273,
+      "win_rate": 62.5
+    }
+  },
+  "trades": [
+    {
+      "bank": "RBA",
+      "event_date": "2025-02-18",
+      "hawkish_score": 75.89348689891624,
+      "signal_type": "buy",
+      "pnl_percent": 1.1147240737637159,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 38,
+      "success": true
+    },
+    {
+      "bank": "BoJ",
+      "event_date": "2025-02-20",
+      "hawkish_score": 73.89267834636217,
+      "signal_type": "buy",
+      "pnl_percent": -0.4261243470806455,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 31,
+      "success": false
+    },
+    {
+      "bank": "ECB",
+      "event_date": "2025-02-21",
+      "hawkish_score": 85.70791628722014,
+      "signal_type": "buy",
+      "pnl_percent": 1.1934341861601512,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 22,
+      "success": true
+    },
+    {
+      "bank": "BoE",
+      "event_date": "2025-02-28",
+      "hawkish_score": 19.601575494909753,
+      "signal_type": "sell",
+      "pnl_percent": 0.5314894179324965,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 23,
+      "success": false
+    },
+    {
+      "bank": "ECB",
+      "event_date": "2025-03-14",
+      "hawkish_score": 14.374588983528277,
+      "signal_type": "sell",
+      "pnl_percent": -0.8333005576931503,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 20,
+      "success": true
+    },
+    {
+      "bank": "RBA",
+      "event_date": "2025-03-16",
+      "hawkish_score": 73.40001861983606,
+      "signal_type": "buy",
+      "pnl_percent": 0.8905673133084562,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 34,
+      "success": true
+    },
+    {
+      "bank": "RBA",
+      "event_date": "2025-03-17",
+      "hawkish_score": 70.4310604855763,
+      "signal_type": "buy",
+      "pnl_percent": -0.5483854564849097,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 46,
+      "success": false
+    },
+    {
+      "bank": "BoE",
+      "event_date": "2025-03-18",
+      "hawkish_score": 15.848638303340863,
+      "signal_type": "sell",
+      "pnl_percent": -1.0715086835019016,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 27,
+      "success": true
+    },
+    {
+      "bank": "BoC",
+      "event_date": "2025-03-19",
+      "hawkish_score": 78.75656453232595,
+      "signal_type": "buy",
+      "pnl_percent": 0.8120615858492263,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 25,
+      "success": true
+    },
+    {
+      "bank": "FOMC",
+      "event_date": "2025-03-27",
+      "hawkish_score": 78.72148826786744,
+      "signal_type": "sell",
+      "pnl_percent": -0.8684029049587098,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 42,
+      "success": true
+    },
+    {
+      "bank": "FOMC",
+      "event_date": "2025-03-28",
+      "hawkish_score": 4.864541004568544,
+      "signal_type": "buy",
+      "pnl_percent": -0.4729609246884914,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 48,
+      "success": false
+    },
+    {
+      "bank": "BoC",
+      "event_date": "2025-03-28",
+      "hawkish_score": 22.336764114716424,
+      "signal_type": "sell",
+      "pnl_percent": -0.8107589077281657,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 21,
+      "success": true
+    },
+    {
+      "bank": "BoJ",
+      "event_date": "2025-04-04",
+      "hawkish_score": 70.59192085699783,
+      "signal_type": "buy",
+      "pnl_percent": -0.5525590110854003,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 15,
+      "success": false
+    },
+    {
+      "bank": "FOMC",
+      "event_date": "2025-04-05",
+      "hawkish_score": 16.420687302540728,
+      "signal_type": "buy",
+      "pnl_percent": 0.8281839533617452,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 30,
+      "success": true
+    },
+    {
+      "bank": "FOMC",
+      "event_date": "2025-04-16",
+      "hawkish_score": 100,
+      "signal_type": "sell",
+      "pnl_percent": -0.920301891928283,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 15,
+      "success": true
+    },
+    {
+      "bank": "BoJ",
+      "event_date": "2025-04-20",
+      "hawkish_score": 88.73029211421817,
+      "signal_type": "buy",
+      "pnl_percent": -0.4925871966725721,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 13,
+      "success": false
+    },
+    {
+      "bank": "BoE",
+      "event_date": "2025-04-20",
+      "hawkish_score": 22.265349229318097,
+      "signal_type": "sell",
+      "pnl_percent": -0.8365270411780237,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 31,
+      "success": true
+    },
+    {
+      "bank": "SNB",
+      "event_date": "2025-04-25",
+      "hawkish_score": 3.9465491038264986,
+      "signal_type": "sell",
+      "pnl_percent": -0.8839617233338635,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 42,
+      "success": true
+    },
+    {
+      "bank": "ECB",
+      "event_date": "2025-04-26",
+      "hawkish_score": 8.125117339397626,
+      "signal_type": "sell",
+      "pnl_percent": -0.8264408238092109,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 37,
+      "success": true
+    },
+    {
+      "bank": "BoJ",
+      "event_date": "2025-04-29",
+      "hawkish_score": 0,
+      "signal_type": "sell",
+      "pnl_percent": -0.9616241332900599,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 22,
+      "success": true
+    },
+    {
+      "bank": "RBA",
+      "event_date": "2025-05-08",
+      "hawkish_score": 84.09682230852974,
+      "signal_type": "buy",
+      "pnl_percent": 0.8965396513043454,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 41,
+      "success": true
+    },
+    {
+      "bank": "BoC",
+      "event_date": "2025-05-22",
+      "hawkish_score": 7.038294522731228,
+      "signal_type": "sell",
+      "pnl_percent": 0.5073113506245245,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 45,
+      "success": false
+    },
+    {
+      "bank": "BoC",
+      "event_date": "2025-05-25",
+      "hawkish_score": 78.63178817949341,
+      "signal_type": "buy",
+      "pnl_percent": 1.187639985146772,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 25,
+      "success": true
+    },
+    {
+      "bank": "BoE",
+      "event_date": "2025-05-28",
+      "hawkish_score": 71.16473275366026,
+      "signal_type": "buy",
+      "pnl_percent": -0.4915709982415095,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 32,
+      "success": false
+    },
+    {
+      "bank": "BoE",
+      "event_date": "2025-05-29",
+      "hawkish_score": 81.28521334653416,
+      "signal_type": "buy",
+      "pnl_percent": -0.4868107733249831,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 25,
+      "success": false
+    },
+    {
+      "bank": "BoJ",
+      "event_date": "2025-05-30",
+      "hawkish_score": 83.05915984418732,
+      "signal_type": "buy",
+      "pnl_percent": 0.9522003135251081,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 31,
+      "success": true
+    },
+    {
+      "bank": "RBA",
+      "event_date": "2025-06-13",
+      "hawkish_score": 0,
+      "signal_type": "sell",
+      "pnl_percent": 0.5479823539166475,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 12,
+      "success": false
+    },
+    {
+      "bank": "BoJ",
+      "event_date": "2025-06-18",
+      "hawkish_score": 72.55725089215147,
+      "signal_type": "buy",
+      "pnl_percent": -0.4419434496070034,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 44,
+      "success": false
+    },
+    {
+      "bank": "BoE",
+      "event_date": "2025-06-18",
+      "hawkish_score": 73.82473840092923,
+      "signal_type": "buy",
+      "pnl_percent": -0.5061328804384679,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 19,
+      "success": false
+    },
+    {
+      "bank": "BoC",
+      "event_date": "2025-06-19",
+      "hawkish_score": 94.3571848940546,
+      "signal_type": "buy",
+      "pnl_percent": 1.0609670385229895,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 17,
+      "success": true
+    },
+    {
+      "bank": "SNB",
+      "event_date": "2025-06-23",
+      "hawkish_score": 78.87147932738013,
+      "signal_type": "buy",
+      "pnl_percent": -0.5969206043001489,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 17,
+      "success": false
+    },
+    {
+      "bank": "SNB",
+      "event_date": "2025-06-30",
+      "hawkish_score": 96.87251989746204,
+      "signal_type": "buy",
+      "pnl_percent": 1.1845107266729038,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 39,
+      "success": true
+    },
+    {
+      "bank": "RBA",
+      "event_date": "2025-07-08",
+      "hawkish_score": 75.63999841911152,
+      "signal_type": "buy",
+      "pnl_percent": 0.9717157369222938,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 15,
+      "success": true
+    },
+    {
+      "bank": "BoC",
+      "event_date": "2025-07-16",
+      "hawkish_score": 73.40571759607776,
+      "signal_type": "buy",
+      "pnl_percent": 1.1713219313234586,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 41,
+      "success": true
+    },
+    {
+      "bank": "ECB",
+      "event_date": "2025-07-20",
+      "hawkish_score": 14.929312000451311,
+      "signal_type": "sell",
+      "pnl_percent": -0.9020939339551257,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 27,
+      "success": true
+    },
+    {
+      "bank": "BoJ",
+      "event_date": "2025-07-25",
+      "hawkish_score": 15.69410494527088,
+      "signal_type": "sell",
+      "pnl_percent": 0.4005380189261043,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 17,
+      "success": false
+    },
+    {
+      "bank": "BoE",
+      "event_date": "2025-07-29",
+      "hawkish_score": 21.89271145338359,
+      "signal_type": "sell",
+      "pnl_percent": 0.5163201083077623,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 25,
+      "success": false
+    },
+    {
+      "bank": "FOMC",
+      "event_date": "2025-07-29",
+      "hawkish_score": 100,
+      "signal_type": "sell",
+      "pnl_percent": -0.954205472144008,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 44,
+      "success": true
+    },
+    {
+      "bank": "BoE",
+      "event_date": "2025-08-02",
+      "hawkish_score": 83.46202485540225,
+      "signal_type": "buy",
+      "pnl_percent": -0.5326877541650992,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 17,
+      "success": false
+    },
+    {
+      "bank": "SNB",
+      "event_date": "2025-08-06",
+      "hawkish_score": 71.41402586516239,
+      "signal_type": "buy",
+      "pnl_percent": 0.9501770081169675,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 46,
+      "success": true
+    },
+    {
+      "bank": "BoJ",
+      "event_date": "2025-08-07",
+      "hawkish_score": 76.51541070579144,
+      "signal_type": "buy",
+      "pnl_percent": 0.9569309399111465,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 23,
+      "success": true
+    },
+    {
+      "bank": "BoE",
+      "event_date": "2025-08-07",
+      "hawkish_score": 28.595813838004627,
+      "signal_type": "sell",
+      "pnl_percent": -1.0644116300935509,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 25,
+      "success": true
+    },
+    {
+      "bank": "BoJ",
+      "event_date": "2025-08-16",
+      "hawkish_score": 100,
+      "signal_type": "buy",
+      "pnl_percent": 0.998111889930811,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 32,
+      "success": true
+    },
+    {
+      "bank": "BoC",
+      "event_date": "2025-08-18",
+      "hawkish_score": 28.397571399938986,
+      "signal_type": "sell",
+      "pnl_percent": 0.4907329560889919,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 47,
+      "success": false
+    },
+    {
+      "bank": "RBA",
+      "event_date": "2025-08-20",
+      "hawkish_score": 24.01715928278315,
+      "signal_type": "sell",
+      "pnl_percent": 0.5118245796745574,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 24,
+      "success": false
+    },
+    {
+      "bank": "FOMC",
+      "event_date": "2025-08-24",
+      "hawkish_score": 6.160399943802453,
+      "signal_type": "buy",
+      "pnl_percent": 1.121420650170647,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 38,
+      "success": true
+    },
+    {
+      "bank": "BoJ",
+      "event_date": "2025-08-27",
+      "hawkish_score": 2.60254744267408,
+      "signal_type": "sell",
+      "pnl_percent": -0.9607035871121645,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 12,
+      "success": true
+    },
+    {
+      "bank": "BoJ",
+      "event_date": "2025-08-27",
+      "hawkish_score": 22.259623922957168,
+      "signal_type": "sell",
+      "pnl_percent": 0.41459667163599545,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 37,
+      "success": false
+    },
+    {
+      "bank": "SNB",
+      "event_date": "2025-09-08",
+      "hawkish_score": 74.67903318146897,
+      "signal_type": "buy",
+      "pnl_percent": -0.5751978670159026,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 15,
+      "success": false
+    },
+    {
+      "bank": "SNB",
+      "event_date": "2025-09-09",
+      "hawkish_score": 7.72163024867865,
+      "signal_type": "sell",
+      "pnl_percent": -1.1216183885792315,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 19,
+      "success": true
+    },
+    {
+      "bank": "BoE",
+      "event_date": "2025-09-14",
+      "hawkish_score": 83.8937498433905,
+      "signal_type": "buy",
+      "pnl_percent": -0.4903729941713146,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 38,
+      "success": false
+    },
+    {
+      "bank": "BoE",
+      "event_date": "2025-09-15",
+      "hawkish_score": 89.16356390523899,
+      "signal_type": "buy",
+      "pnl_percent": -0.5084189659230871,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 32,
+      "success": false
+    },
+    {
+      "bank": "RBA",
+      "event_date": "2025-09-17",
+      "hawkish_score": 29.96447188616822,
+      "signal_type": "sell",
+      "pnl_percent": -0.9503551742509495,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 45,
+      "success": true
+    },
+    {
+      "bank": "RBA",
+      "event_date": "2025-09-26",
+      "hawkish_score": 24.481126909412467,
+      "signal_type": "sell",
+      "pnl_percent": -0.9824021755786707,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 20,
+      "success": true
+    },
+    {
+      "bank": "SNB",
+      "event_date": "2025-10-03",
+      "hawkish_score": 80.05185236328916,
+      "signal_type": "buy",
+      "pnl_percent": 0.9453665292169473,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 24,
+      "success": true
+    },
+    {
+      "bank": "BoJ",
+      "event_date": "2025-10-04",
+      "hawkish_score": 86.9559010039817,
+      "signal_type": "buy",
+      "pnl_percent": 0.8983726027531136,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 22,
+      "success": true
+    },
+    {
+      "bank": "RBA",
+      "event_date": "2025-10-14",
+      "hawkish_score": 18.341267409788877,
+      "signal_type": "sell",
+      "pnl_percent": 0.4964329757665143,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 39,
+      "success": false
+    },
+    {
+      "bank": "BoJ",
+      "event_date": "2025-10-14",
+      "hawkish_score": 10.912864028980756,
+      "signal_type": "sell",
+      "pnl_percent": -0.9552023385394984,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 16,
+      "success": true
+    },
+    {
+      "bank": "BoJ",
+      "event_date": "2025-10-15",
+      "hawkish_score": 100,
+      "signal_type": "buy",
+      "pnl_percent": 1.1347659727878558,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 22,
+      "success": true
+    },
+    {
+      "bank": "BoC",
+      "event_date": "2025-10-26",
+      "hawkish_score": 1.6617246167201927,
+      "signal_type": "sell",
+      "pnl_percent": 0.5720519445222031,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 29,
+      "success": false
+    },
+    {
+      "bank": "BoE",
+      "event_date": "2025-10-27",
+      "hawkish_score": 82.04204642250536,
+      "signal_type": "buy",
+      "pnl_percent": 1.0203265614782842,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 13,
+      "success": true
+    },
+    {
+      "bank": "BoC",
+      "event_date": "2025-10-27",
+      "hawkish_score": 94.13299656440205,
+      "signal_type": "buy",
+      "pnl_percent": 0.9431169829336267,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 28,
+      "success": true
+    },
+    {
+      "bank": "SNB",
+      "event_date": "2025-11-05",
+      "hawkish_score": 13.780874214749453,
+      "signal_type": "sell",
+      "pnl_percent": 0.4030588831671749,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 17,
+      "success": false
+    },
+    {
+      "bank": "BoC",
+      "event_date": "2025-11-08",
+      "hawkish_score": 16.64950147832763,
+      "signal_type": "sell",
+      "pnl_percent": 0.4929630195392519,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 38,
+      "success": false
+    },
+    {
+      "bank": "BoC",
+      "event_date": "2025-11-10",
+      "hawkish_score": 79.8952743255477,
+      "signal_type": "buy",
+      "pnl_percent": 0.8516411724819376,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 36,
+      "success": true
+    },
+    {
+      "bank": "SNB",
+      "event_date": "2025-11-12",
+      "hawkish_score": 26.211616277759976,
+      "signal_type": "sell",
+      "pnl_percent": -1.1060721236053301,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 16,
+      "success": true
+    },
+    {
+      "bank": "FOMC",
+      "event_date": "2025-11-13",
+      "hawkish_score": 77.8982500781454,
+      "signal_type": "sell",
+      "pnl_percent": 0.5350290860303458,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 28,
+      "success": false
+    },
+    {
+      "bank": "SNB",
+      "event_date": "2025-11-17",
+      "hawkish_score": 0,
+      "signal_type": "sell",
+      "pnl_percent": 0.5794480594712795,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 37,
+      "success": false
+    },
+    {
+      "bank": "SNB",
+      "event_date": "2025-11-20",
+      "hawkish_score": 14.34419045559946,
+      "signal_type": "sell",
+      "pnl_percent": 0.5787925733409172,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 23,
+      "success": false
+    },
+    {
+      "bank": "BoJ",
+      "event_date": "2025-12-08",
+      "hawkish_score": 16.032004136475116,
+      "signal_type": "sell",
+      "pnl_percent": -1.0836655617011146,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 13,
+      "success": true
+    },
+    {
+      "bank": "RBA",
+      "event_date": "2025-12-13",
+      "hawkish_score": 99.61702503278724,
+      "signal_type": "buy",
+      "pnl_percent": -0.5939054921888061,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 34,
+      "success": false
+    },
+    {
+      "bank": "RBA",
+      "event_date": "2025-12-16",
+      "hawkish_score": 70.52581544913589,
+      "signal_type": "buy",
+      "pnl_percent": -0.4032933033565095,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 34,
+      "success": false
+    },
+    {
+      "bank": "ECB",
+      "event_date": "2025-12-21",
+      "hawkish_score": 80.31670951692647,
+      "signal_type": "buy",
+      "pnl_percent": -0.44791120535040235,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 39,
+      "success": false
+    },
+    {
+      "bank": "BoE",
+      "event_date": "2025-12-21",
+      "hawkish_score": 81.15616887794545,
+      "signal_type": "buy",
+      "pnl_percent": -0.4850361342983933,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 43,
+      "success": false
+    },
+    {
+      "bank": "ECB",
+      "event_date": "2025-12-25",
+      "hawkish_score": 24.147308259163953,
+      "signal_type": "sell",
+      "pnl_percent": 0.44229093835508243,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 32,
+      "success": false
+    },
+    {
+      "bank": "BoC",
+      "event_date": "2025-12-30",
+      "hawkish_score": 23.541873436248984,
+      "signal_type": "sell",
+      "pnl_percent": 0.49686086615251956,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 41,
+      "success": false
+    },
+    {
+      "bank": "SNB",
+      "event_date": "2026-01-03",
+      "hawkish_score": 89.70371986787498,
+      "signal_type": "buy",
+      "pnl_percent": 0.8202197561074365,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 48,
+      "success": true
+    },
+    {
+      "bank": "SNB",
+      "event_date": "2026-01-06",
+      "hawkish_score": 82.10684324661372,
+      "signal_type": "buy",
+      "pnl_percent": 1.199871455881581,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 20,
+      "success": true
+    },
+    {
+      "bank": "SNB",
+      "event_date": "2026-01-07",
+      "hawkish_score": 94.15649468133009,
+      "signal_type": "buy",
+      "pnl_percent": -0.42765784147270625,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 12,
+      "success": false
+    },
+    {
+      "bank": "ECB",
+      "event_date": "2026-01-17",
+      "hawkish_score": 87.631691438039,
+      "signal_type": "buy",
+      "pnl_percent": 0.9435757009450481,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 29,
+      "success": true
+    },
+    {
+      "bank": "SNB",
+      "event_date": "2026-01-18",
+      "hawkish_score": 11.52746884730167,
+      "signal_type": "sell",
+      "pnl_percent": 0.5260663166200428,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 22,
+      "success": false
+    },
+    {
+      "bank": "SNB",
+      "event_date": "2026-01-22",
+      "hawkish_score": 82.41595828305739,
+      "signal_type": "buy",
+      "pnl_percent": 0.8677107626252052,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 12,
+      "success": true
+    },
+    {
+      "bank": "RBA",
+      "event_date": "2026-01-28",
+      "hawkish_score": 11.602509678595204,
+      "signal_type": "sell",
+      "pnl_percent": -1.1212209681187035,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 17,
+      "success": true
+    },
+    {
+      "bank": "BoE",
+      "event_date": "2026-02-01",
+      "hawkish_score": 100,
+      "signal_type": "buy",
+      "pnl_percent": 0.9962322504372281,
+      "max_drawdown": 0.5,
+      "holding_period_hours": 25,
+      "success": true
+    }
+  ]
+}

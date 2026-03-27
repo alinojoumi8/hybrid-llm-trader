@@ -1,0 +1,34 @@
+
+🏦 CENTRAL BANK ALERT - ECB
+
+⏰ Event: Rate Decision
+📅 Date: Thursday, March 12, 2026
+🕐 Time: 08:15 CET
+⏳ Countdown: 9 hours
+
+💥 Expected Impact: HIGH
+📊 Affected Pairs: EURUSD, EURGBP, EURJPY, DAX, CAC40
+
+⚠️ Trading Recommendations:
+• Reduce position sizes before event
+• Widen stop losses
+• Consider staying flat during announcement
+• Watch for volatility expansion
+
+📈 Signal will be generated after statement release.
+
+
+📅 Summary (Next 30 Days):
+• Total Events: 7
+• FOMC: 1
+• ECB: 1
+• BoE: 1
+• BoJ: 1
+
+📡 Data Source: Alpha Vantage API
+
+💡 Tip: Central bank events often cause 50-100 pip moves in forex pairs.
+Prepare your risk management accordingly.
+
+---
+🤖 Sent by Morpheus Central Bank Monitor

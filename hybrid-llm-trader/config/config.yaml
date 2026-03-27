@@ -1,0 +1,103 @@
+# Hybrid LLM Trader Configuration
+
+# Data Sources
+data:
+  # Alpha Vantage for price data
+  alpha_vantage_api_key: "${ALPHA_VANTAGE_API_KEY}"
+  
+  # Market Intelligence OS Database (SQLite)
+  market_intel_db: "${MARKET_INTEL_DB_PATH:./data/market_intel.db}"
+  
+  # Cache settings
+  cache_dir: "./data/cache"
+  cache_ttl_hours: 24
+
+# LLM Configuration
+llm:
+  # Provider: openai, anthropic, deepseek, ollama
+  provider: "${LLM_PROVIDER:openai}"
+  
+  # API Keys
+  openai_api_key: "${OPENAI_API_KEY}"
+  anthropic_api_key: "${ANTHROPIC_API_KEY}"
+  deepseek_api_key: "${DEEPSEEK_API_KEY}"
+  
+  # Model selection
+  primary_model: "${LLM_MODEL:gpt-4o}"
+  fallback_model: "${LLM_FALLBACK_MODEL:gpt-3.5-turbo}"
+  
+  # Generation parameters
+  temperature: 0.2
+  max_tokens: 2000
+  timeout: 60
+
+# Trading Configuration
+trading:
+  # Paper trading settings
+  initial_capital: 100000
+  currency: "USD"
+  
+  # Assets to trade
+  symbols:
+    - "XAUUSD"    # Gold
+    - "USDCAD"    # USD/CAD
+    - "EURUSD"    # EUR/USD
+    - "BTCUSD"    # Bitcoin
+    - "SPY"       # S&P 500 ETF
+  
+  # Trading parameters
+  max_position_pct: 20.0        # Max % of portfolio per position
+  max_total_exposure: 80.0      # Max % of portfolio in all positions
+  
+  # Risk management
+  stop_loss_pct: 2.0            # Stop loss percentage
+  take_profit_pct: 4.0          # Take profit percentage
+  max_drawdown_pct: 10.0        # Halt trading if drawdown exceeds this
+  
+  # Transaction costs
+  commission_pct: 0.001         # 0.1% commission
+  spread_pct: 0.0005            # 0.05% spread
+
+# Strategy Configuration
+strategies:
+  smart_money_following:
+    name: "Smart Money Following"
+    description: "Combines COT, sentiment, technical, and options flow signals"
+    min_signals_for_buy: 3
+    min_signals_for_sell: 3
+    
+    # Signal weights
+    weights:
+      cot_signal: 0.30
+      sentiment_signal: 0.25
+      technical_signal: 0.25
+      options_signal: 0.20
+
+# Agent Configuration
+agents:
+  market_analyst:
+    enabled: true
+    description: "Analyzes COT and technical data"
+    
+  sentiment_analyst:
+    enabled: true
+    description: "Analyzes social/news sentiment"
+    
+  risk_manager:
+    enabled: true
+    description: "Manages position sizing and risk"
+    
+  portfolio_manager:
+    enabled: true
+    description: "Manages capital allocation"
+
+# API Configuration
+api:
+  host: "0.0.0.0"
+  port: 8000
+  cors_origins: ["http://localhost:3000", "http://localhost:3001"]
+
+# Dashboard Configuration
+dashboard:
+  title: "Hybrid LLM Trader"
+  refresh_interval_seconds: 30

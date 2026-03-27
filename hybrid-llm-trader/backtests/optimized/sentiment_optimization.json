@@ -1,0 +1,186 @@
+{
+  "strategy": "sentiment",
+  "optimization_metric": "sharpe",
+  "best_params": {
+    "fear_drop_5bar": 0.025,
+    "greed_rally_5bar": 0.04,
+    "oversold_threshold": 0.25,
+    "overbought_threshold": 0.75,
+    "min_fear_score": 3,
+    "min_greed_score": 2,
+    "min_bars_between_trades": 3
+  },
+  "top_10_results": [
+    {
+      "params": {
+        "fear_drop_5bar": 0.025,
+        "greed_rally_5bar": 0.04,
+        "oversold_threshold": 0.25,
+        "overbought_threshold": 0.75,
+        "min_fear_score": 3,
+        "min_greed_score": 2,
+        "min_bars_between_trades": 3
+      },
+      "sharpe": 16.828929276504688,
+      "return": 7.738318735506647,
+      "max_dd": 0.6585825375692205,
+      "win_rate": 65.4320987654321,
+      "trades": 81,
+      "profit_factor": 2.7590822733394447
+    },
+    {
+      "params": {
+        "fear_drop_5bar": 0.025,
+        "greed_rally_5bar": 0.04,
+        "oversold_threshold": 0.2,
+        "overbought_threshold": 0.8,
+        "min_fear_score": 2,
+        "min_greed_score": 4,
+        "min_bars_between_trades": 2
+      },
+      "sharpe": 15.458233876803261,
+      "return": 7.2742385536861836,
+      "max_dd": 1.232740294362942,
+      "win_rate": 64.83516483516483,
+      "trades": 91,
+      "profit_factor": 2.3862047836863507
+    },
+    {
+      "params": {
+        "fear_drop_5bar": 0.025,
+        "greed_rally_5bar": 0.025,
+        "oversold_threshold": 0.3,
+        "overbought_threshold": 0.75,
+        "min_fear_score": 4,
+        "min_greed_score": 4,
+        "min_bars_between_trades": 3
+      },
+      "sharpe": 15.347639388535283,
+      "return": 6.764862173478002,
+      "max_dd": 0.6263274804396873,
+      "win_rate": 62.19512195121951,
+      "trades": 82,
+      "profit_factor": 2.6034002086329
+    },
+    {
+      "params": {
+        "fear_drop_5bar": 0.025,
+        "greed_rally_5bar": 0.03,
+        "oversold_threshold": 0.25,
+        "overbought_threshold": 0.8,
+        "min_fear_score": 3,
+        "min_greed_score": 3,
+        "min_bars_between_trades": 2
+      },
+      "sharpe": 14.261618541565094,
+      "return": 6.790503114165506,
+      "max_dd": 0.764838104868861,
+      "win_rate": 64.36781609195403,
+      "trades": 87,
+      "profit_factor": 2.504707389750244
+    },
+    {
+      "params": {
+        "fear_drop_5bar": 0.025,
+        "greed_rally_5bar": 0.025,
+        "oversold_threshold": 0.15,
+        "overbought_threshold": 0.75,
+        "min_fear_score": 4,
+        "min_greed_score": 2,
+        "min_bars_between_trades": 4
+      },
+      "sharpe": 13.929802316974184,
+      "return": 6.483321477098435,
+      "max_dd": 0.9263504434455296,
+      "win_rate": 65.06024096385542,
+      "trades": 83,
+      "profit_factor": 2.5640082193341263
+    },
+    {
+      "params": {
+        "fear_drop_5bar": 0.02,
+        "greed_rally_5bar": 0.04,
+        "oversold_threshold": 0.2,
+        "overbought_threshold": 0.7,
+        "min_fear_score": 2,
+        "min_greed_score": 4,
+        "min_bars_between_trades": 4
+      },
+      "sharpe": 13.796059664420836,
+      "return": 6.647076088623057,
+      "max_dd": 0.8334916993778878,
+      "win_rate": 68.83116883116884,
+      "trades": 77,
+      "profit_factor": 2.606477297372151
+    },
+    {
+      "params": {
+        "fear_drop_5bar": 0.03,
+        "greed_rally_5bar": 0.035,
+        "oversold_threshold": 0.25,
+        "overbought_threshold": 0.8,
+        "min_fear_score": 3,
+        "min_greed_score": 4,
+        "min_bars_between_trades": 3
+      },
+      "sharpe": 13.623263155548122,
+      "return": 6.665877504063842,
+      "max_dd": 0.8279509826281065,
+      "win_rate": 63.095238095238095,
+      "trades": 84,
+      "profit_factor": 2.304340240844497
+    },
+    {
+      "params": {
+        "fear_drop_5bar": 0.02,
+        "greed_rally_5bar": 0.035,
+        "oversold_threshold": 0.25,
+        "overbought_threshold": 0.75,
+        "min_fear_score": 3,
+        "min_greed_score": 4,
+        "min_bars_between_trades": 4
+      },
+      "sharpe": 13.033943354305258,
+      "return": 6.031795467087795,
+      "max_dd": 0.8630744526369613,
+      "win_rate": 60.97560975609756,
+      "trades": 82,
+      "profit_factor": 2.629650865380464
+    },
+    {
+      "params": {
+        "fear_drop_5bar": 0.02,
+        "greed_rally_5bar": 0.04,
+        "oversold_threshold": 0.25,
+        "overbought_threshold": 0.75,
+        "min_fear_score": 3,
+        "min_greed_score": 4,
+        "min_bars_between_trades": 3
+      },
+      "sharpe": 12.898745624519655,
+      "return": 5.545041335522954,
+      "max_dd": 0.7252909875982902,
+      "win_rate": 66.27906976744185,
+      "trades": 86,
+      "profit_factor": 2.1603873851823647
+    },
+    {
+      "params": {
+        "fear_drop_5bar": 0.025,
+        "greed_rally_5bar": 0.04,
+        "oversold_threshold": 0.15,
+        "overbought_threshold": 0.75,
+        "min_fear_score": 2,
+        "min_greed_score": 3,
+        "min_bars_between_trades": 5
+      },
+      "sharpe": 12.867636555023731,
+      "return": 5.94253332401182,
+      "max_dd": 0.6986222430795065,
+      "win_rate": 63.63636363636363,
+      "trades": 77,
+      "profit_factor": 2.47414685513953
+    }
+  ],
+  "total_combinations_tested": 14400
+}

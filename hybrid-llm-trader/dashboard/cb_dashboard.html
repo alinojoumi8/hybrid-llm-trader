@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Central Bank Monitor Dashboard</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            min-height: 100vh;
+            color: #fff;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            padding: 30px 0;
+            border-bottom: 2px solid rgba(255,255,255,0.2);
+            margin-bottom: 30px;
+        }
+        
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        header .subtitle {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .stat-card {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            border: 1px solid rgba(255,255,255,0.2);
+            transition: transform 0.3s;
+        }
+        
+        .stat-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .stat-card .number {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #4CAF50;
+        }
+        
+        .stat-card .label {
+            font-size: 0.9em;
+            opacity: 0.8;
+            margin-top: 5px;
+        }
+        
+        .next-event {
+            background: rgba(255,255,255,0.15);
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 30px;
+            border: 2px solid #FFD700;
+        }
+        
+        .next-event h2 {
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .countdown {
+            font-size: 3em;
+            font-weight: bold;
+            text-align: center;
+            margin: 20px 0;
+            color: #FFD700;
+            text-shadow: 0 0 20px rgba(255,215,0,0.5);
+        }
+        
+        .event-details {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .detail-box {
+            background: rgba(0,0,0,0.2);
+            padding: 15px;
+            border-radius: 10px;
+        }
+        
+        .detail-box h3 {
+            font-size: 0.9em;
+            opacity: 0.7;
+            margin-bottom: 5px;
+        }
+        
+        .detail-box .value {
+            font-size: 1.3em;
+            font-weight: bold;
+        }
+        
+        .timeline {
+            background: rgba(255,255,255,0.1);
+            border-radius: 20px;
+            padding: 30px;
+        }
+        
+        .timeline h2 {
+            font-size: 1.8em;
+            margin-bottom: 20px;
+        }
+        
+        .event-item {
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            margin-bottom: 10px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 10px;
+            border-left: 4px solid #4CAF50;
+            transition: all 0.3s;
+        }
+        
+        .event-item:hover {
+            background: rgba(255,255,255,0.1);
+            transform: translateX(5px);
+        }
+        
+        .event-item.high-impact {
+            border-left-color: #f44336;
+        }
+        
+        .event-date {
+            min-width: 120px;
+            font-weight: bold;
+        }
+        
+        .event-bank {
+            min-width: 80px;
+            font-size: 1.2em;
+        }
+        
+        .event-type {
+            flex: 1;
+            opacity: 0.9;
+        }
+        
+        .event-pairs {
+            font-size: 0.85em;
+            opacity: 0.7;
+        }
+        
+        .impact-badge {
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8em;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        
+        .impact-high {
+            background: #f44336;
+        }
+        
+        .bank-colors {
+            FOMC: #1e88e5;
+            ECB: #43a047;
+            BoE: #e53935;
+            BoJ: #fb8c00;
+            RBA: #8e24aa;
+            BoC: #00acc1;
+            SNB: #f4511e;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 30px;
+            opacity: 0.7;
+            font-size: 0.9em;
+        }
+        
+        .refresh-time {
+            text-align: center;
+            opacity: 0.6;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🏦 Central Bank Monitor</h1>
+            <p class="subtitle">Real-time tracking of FOMC, ECB, BoE, BoJ, RBA, BoC, SNB</p>
+        </header>
+        
+        <div class="refresh-time">
+            Last updated: 2026-02-13 10:52:29 EST
+        </div>
+        
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="number">26</div>
+                <div class="label">Upcoming Events<br>(Next 90 Days)</div>
+            </div>
+            <div class="stat-card">
+                <div class="number">2</div>
+                <div class="label">FOMC Meetings</div>
+            </div>
+            <div class="stat-card">
+                <div class="number">2</div>
+                <div class="label">ECB Meetings</div>
+            </div>
+            <div class="stat-card">
+                <div class="number">7</div>
+                <div class="label">Central Banks<br>Monitored</div>
+            </div>
+        </div>
+        
+        
+        <div class="next-event">
+            <h2>🎯 Next Event</h2>
+            <div class="countdown">-512h 7m</div>
+            <div class="event-details">
+                <div class="detail-box">
+                    <h3>Central Bank</h3>
+                    <div class="value">BoJ</div>
+                </div>
+                <div class="detail-box">
+                    <h3>Date & Time</h3>
+                    <div class="value">Jan 23, 03:00 JST</div>
+                </div>
+                <div class="detail-box">
+                    <h3>Event Type</h3>
+                    <div class="value">Rate Decision</div>
+                </div>
+                <div class="detail-box">
+                    <h3>Impact Level</h3>
+                    <div class="value" style="color: #f44336;">HIGH</div>
+                </div>
+                <div class="detail-box" style="grid-column: 1 / -1;">
+                    <h3>Affected Pairs</h3>
+                    <div class="value">USDJPY, EURJPY, GBPJPY, Nikkei225</div>
+                </div>
+            </div>
+        </div>
+        
+        
+        <div class="timeline">
+            <h2>📅 Upcoming Events Timeline</h2>
+            
+            <div class="event-item high-impact">
+                <div class="event-date">Jan 23</div>
+                <div class="event-bank">BoJ</div>
+                <div class="event-type">Rate Decision</div>
+                <div class="event-pairs">USDJPY, EURJPY, GBPJPY...</div>
+                <span class="impact-badge impact-high">high</span>
+            </div>
+            
+            <div class="event-item high-impact">
+                <div class="event-date">Feb 06</div>
+                <div class="event-bank">BoE</div>
+                <div class="event-type">Rate Decision</div>
+                <div class="event-pairs">GBPUSD, EURGBP, GBPJPY...</div>
+                <span class="impact-badge impact-high">high</span>
+            </div>
+            
+            <div class="event-item high-impact">
+                <div class="event-date">Mar 04</div>
+                <div class="event-bank">RBA</div>
+                <div class="event-type">Rate Decision</div>
+                <div class="event-pairs">AUDUSD, AUDJPY, AUDNZD...</div>
+                <span class="impact-badge impact-high">high</span>
+            </div>
+            
+            <div class="event-item high-impact">
+                <div class="event-date">Mar 12</div>
+                <div class="event-bank">ECB</div>
+                <div class="event-type">Rate Decision</div>
+                <div class="event-pairs">EURUSD, EURGBP, EURJPY...</div>
+                <span class="impact-badge impact-high">high</span>
+            </div>
+            
+            <div class="event-item high-impact">
+                <div class="event-date">Mar 12</div>
+                <div class="event-bank">BoC</div>
+                <div class="event-type">Rate Decision</div>
+                <div class="event-pairs">USDCAD, CADJPY, EURCAD...</div>
+                <span class="impact-badge impact-high">high</span>
+            </div>
+            
+            <div class="event-item high-impact">
+                <div class="event-date">Mar 18</div>
+                <div class="event-bank">BoJ</div>
+                <div class="event-type">Rate Decision</div>
+                <div class="event-pairs">USDJPY, EURJPY, GBPJPY...</div>
+                <span class="impact-badge impact-high">high</span>
+            </div>
+            
+            <div class="event-item high-impact">
+                <div class="event-date">Mar 18</div>
+                <div class="event-bank">FOMC</div>
+                <div class="event-type">Rate Decision</div>
+                <div class="event-pairs">EURUSD, GBPUSD, USDJPY...</div>
+                <span class="impact-badge impact-high">high</span>
+            </div>
+            
+            <div class="event-item high-impact">
+                <div class="event-date">Mar 20</div>
+                <div class="event-bank">SNB</div>
+                <div class="event-type">Rate Decision</div>
+                <div class="event-pairs">USDCHF, EURCHF, CHFJPY...</div>
+                <span class="impact-badge impact-high">high</span>
+            </div>
+            
+            <div class="event-item high-impact">
+                <div class="event-date">Mar 20</div>
+                <div class="event-bank">BoE</div>
+                <div class="event-type">Rate Decision</div>
+                <div class="event-pairs">GBPUSD, EURGBP, GBPJPY...</div>
+                <span class="impact-badge impact-high">high</span>
+            </div>
+            
+            <div class="event-item high-impact">
+                <div class="event-date">Apr 01</div>
+                <div class="event-bank">RBA</div>
+                <div class="event-type">Rate Decision</div>
+                <div class="event-pairs">AUDUSD, AUDJPY, AUDNZD...</div>
+                <span class="impact-badge impact-high">high</span>
+            </div>
+            
+            <div class="event-item high-impact">
+                <div class="event-date">Apr 16</div>
+                <div class="event-bank">ECB</div>
+                <div class="event-type">Rate Decision</div>
+                <div class="event-pairs">EURUSD, EURGBP, EURJPY...</div>
+                <span class="impact-badge impact-high">high</span>
+            </div>
+            
+            <div class="event-item high-impact">
+                <div class="event-date">Apr 16</div>
+                <div class="event-bank">BoC</div>
+                <div class="event-type">Rate Decision</div>
+                <div class="event-pairs">USDCAD, CADJPY, EURCAD...</div>
+                <span class="impact-badge impact-high">high</span>
+            </div>
+            
+            <div class="event-item high-impact">
+                <div class="event-date">Apr 29</div>
+                <div class="event-bank">BoJ</div>
+                <div class="event-type">Rate Decision</div>
+                <div class="event-pairs">USDJPY, EURJPY, GBPJPY...</div>
+                <span class="impact-badge impact-high">high</span>
+            </div>
+            
+            <div class="event-item high-impact">
+                <div class="event-date">May 06</div>
+                <div class="event-bank">FOMC</div>
+                <div class="event-type">Rate Decision</div>
+                <div class="event-pairs">EURUSD, GBPUSD, USDJPY...</div>
+                <span class="impact-badge impact-high">high</span>
+            </div>
+            
+            <div class="event-item high-impact">
+                <div class="event-date">May 06</div>
+                <div class="event-bank">RBA</div>
+                <div class="event-type">Rate Decision</div>
+                <div class="event-pairs">AUDUSD, AUDJPY, AUDNZD...</div>
+                <span class="impact-badge impact-high">high</span>
+            </div>
+            
+        </div>
+        
+        <footer>
+            <p>🤖 Generated by Morpheus Central Bank Monitor</p>
+            <p>Data updates every 15 minutes | Trading signals generated post-event</p>
+        </footer>
+    </div>
+    
+    <script>
+        // Auto-refresh every 5 minutes
+        setTimeout(function() {
+            location.reload();
+        }, 300000);
+    </script>
+</body>
+</html>
